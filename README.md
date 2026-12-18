@@ -1,17 +1,3 @@
----
-title: Smart Farm Crisis Response Agent
-emoji: 🌾
-colorFrom: green
-colorTo: green
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: AI farm crisis detection for drought frost flooding
-python_version: "3.10"
----
-
 # Smart Farm Crisis Agent
 
 Monitors weather and soil sensors to detect farm crises and alert farmers and crop buyers.
